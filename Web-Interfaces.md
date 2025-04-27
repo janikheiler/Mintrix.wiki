@@ -1,9 +1,8 @@
-# Web-Interfaces
-
 ## HelloWorld
 Das Web-Interface **HelloWorld** zeigt den Text "Hello World!" und eignet sich für Tests.
 
 Einbindung: ```#include <Mintrix/Webpage_HelloWorld.h>```
+
 Variable: ```WebPage::helloworld```
 
 [[/images/web-interfaces/web-interfaces_HelloWorld.png|Screenshot von HelloWorld]]
@@ -14,6 +13,7 @@ _HelloWorld verfügt über keine Schlüssel-Wert-Paare._
 Das Web-Interface BigButton besteht aus einem großen Knopf.
 
 Einbindung: ```#include <Mintrix/Webpage_BigButton.h>```
+
 Variable: ```WebPage::bigbutton```
 
 [[/images/web-interfaces/web-interfaces_BigButton.png|Screenshot von BigButton]]
@@ -24,6 +24,7 @@ _BigButton verfügt über keine Schlüssel-Wert-Paare._
 Das Web-Interface **PixelButtons** besteht aus fünf Knöpfen in den Farben schwarz, weiß, rot, grün und blau.
 
 Einbindung: ```#include <Mintrix/Webpage_PixelButtons.h>```
+
 Variable: ```WebPage::pixelbuttons```
 
 [[/images/web-interfaces/web-interfaces_PixelButtons.png|Screenshot von PixelButtons]]
@@ -37,6 +38,7 @@ Variable: ```WebPage::pixelbuttons```
 Das Web-Interface **GameControl** besteht aus fünf Knöpfen. Die vier äußeren Knöpfe könnten als Steuertasten und der mittlere Knopf als Aktionstaste aufgefasst werden.
 
 Einbindung: ```#include <Mintrix/Webpage_GameControl.h>```
+
 Variable: ```WebPage::gamecontrol```
 
 [[/images/web-interfaces/web-interfaces_GameControl.png|Screenshot von GameControl]]
@@ -49,6 +51,7 @@ Variable: ```WebPage::gamecontrol```
 Das Web-Interface **TextInput** besteht aus einem Textfeld und einem Knopf zum absenden des Textfeldinhalts.
 
 Einbindung: ```#include <Mintrix/Webpage_TextInput.h>```
+
 Variable: ```WebPage::textinput```
 
 [[/images/web-interfaces/web-interfaces_TextInput.png|Screenshot von TextInput]]
@@ -61,6 +64,7 @@ Variable: ```WebPage::textinput```
 Das Web-Interface **Keyboard** zeigt eine Tastatur, mit der man Texte (A-Z, 0-9, Leerzeichen) absenden kann.
 
 Einbindung: ```#include <Mintrix/Webpage_Keyboard.h>```
+
 Variable: ```WebPage::keyboard```
 
 [[/images/web-interfaces/web-interfaces_Keyboard.png|Screenshot von Keyboard]]
